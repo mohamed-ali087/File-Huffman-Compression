@@ -1,0 +1,2 @@
+# huffman
+HuffmanTree class implementation.
